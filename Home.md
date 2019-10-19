@@ -1,3 +1,4 @@
+https://www.youtube.com/watch?v=jpxFE4yjIVo
 1) What are the qualities of successful team leader?
 
 * **Communicate** effectively
