@@ -40,7 +40,11 @@ Light weight, Simple to understand, Difficult to master (mat vary from environme
 * Impedement
 * Release burn down & sprint burn down
 * product increment
- 
+### Scrum Characteristics
+*  Enabling => Continuous Improvements ,product progresses in a series "sprints", Self- organizing and multi-disciplinary teams
+
+
+* Constraining =>  No specific engineering practices describe, One of the "agile framework"
 
 
 
