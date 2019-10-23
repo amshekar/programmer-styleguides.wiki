@@ -13,6 +13,14 @@ In iterative and incremental agile software development framework for managing p
 ### Incremental
 *  Deployment strategy
 *  Version of a product, intended for consumption
+### Product life cycle :
+ Something which is continuous
+### project life cycle :
+ which has start and end date 
+### Scrum concepts
+Light weight, Simple to understand, Difficult to master (mat vary from environment to environment)
+ 
+
 
 
 
