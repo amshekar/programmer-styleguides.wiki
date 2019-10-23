@@ -18,7 +18,20 @@ In iterative and incremental agile software development framework for managing p
 ### project life cycle :
  which has start and end date 
 ### Scrum concepts
-Light weight, Simple to understand, Difficult to master (mat vary from environment to environment)
+Light weight, Simple to understand, Difficult to master (mat vary from environment to environment so no silver bullet)
+###Scrum Roles
+* Product Owner
+* Scrum Master
+* Development\Delivery Team
+###Scrum Events
+
+###Scrum Artifacts
+* Product Backlog
+* Product Backlog Item
+* Sprint Backlog
+* Impedement
+* Release burn down & sprint burn down
+* product increment
  
 
 
