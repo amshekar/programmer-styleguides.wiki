@@ -26,3 +26,14 @@ I would motivate my team by communicate with them in three ways. Firstly, by tal
 
 => Delegate Responsibility,Follow Up and follow through. 
 One person can accountable can scream when the things are not getting done. More than one can responsible to the task to get done.
+
+=>Responsibility vs Accountability ?
+
+
+What can be deligated and can't be deligated ?
+
+
+DM,PM and Lead responsibilities
+
+
+Discusswith the associate and convey the message to DM or PM how importamt this associate to the Organization etc
