@@ -46,6 +46,14 @@ Light weight, Simple to understand, Difficult to master (mat vary from environme
 
 * Constraining =>  No specific engineering practices describe, One of the "agile framework"
 
+### Scrum Challenges
+* Scrum reveals the process problems
+* Scrum depends on supporting engineering practices
+* All pieces should come together to really benefit from Scrum
+* Organization culture is a cornerstone
+* Scrum is defined for single team only
+* Scrum implies continuous improvement
+
 
 
 
