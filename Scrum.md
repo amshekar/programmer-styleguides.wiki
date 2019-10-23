@@ -19,13 +19,20 @@ In iterative and incremental agile software development framework for managing p
  which has start and end date 
 ### Scrum concepts
 Light weight, Simple to understand, Difficult to master (mat vary from environment to environment so no silver bullet)
-###Scrum Roles
+### Scrum Roles
 * Product Owner
 * Scrum Master
 * Development\Delivery Team
-###Scrum Events
 
-###Scrum Artifacts
+### Scrum Events
+* Sprint
+* Daily Scrum
+* Sprint Planning
+* Sprint Review
+* Sprint Retrospective
+* Backlog Increment
+
+### Scrum Artifacts
 * Product Backlog
 * Product Backlog Item
 * Sprint Backlog
