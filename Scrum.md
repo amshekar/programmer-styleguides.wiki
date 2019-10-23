@@ -1,5 +1,6 @@
 https://videoportal.epam.com/video/PoAl11a8
 
+Its a framework its gives a way to manage your work not necessarily have to do your work 
 ### Scrum Problems:
 1. Changing requirements
 1. Need to deliver faster to market 
