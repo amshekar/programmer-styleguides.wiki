@@ -1,6 +1,6 @@
 Scrum Problems:
-Changing requirements
-Need to deliver faster to market 
-Declining quality because of the deliver pressure
+1. Changing requirements
+1. Need to deliver faster to market 
+1. Declining quality because of the deliver pressure
 
 
