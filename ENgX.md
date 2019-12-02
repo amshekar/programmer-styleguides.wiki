@@ -16,4 +16,9 @@
    Software Release: The process of delivering IT functionality to production
    Product Release : The process of launching a new product for a specific market or user base
 5) Code Quality Gates:
+   Code Quality can be two categorizes:
+   Functionaly code quality :The way it was working -> Unittesting and functionality will ensure
+   Structural code quality  : The way it was written ->
+   Code=> Unittest=>Automated code analysis in IDE=>Manual Code Review then merge the code 
+
 
